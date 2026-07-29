@@ -42,15 +42,20 @@ export default function Hero() {
             </motion.p>
 
             <motion.div variants={item} className="flex flex-wrap items-center gap-3">
-              <a href="#projets" className="btn-white">
-                Voir mes projets
-                <FiArrowRight size={15} />
-              </a>
-              <a href="#contact" className="btn-outline">
-                <FiDownload size={15} />
-                Télécharger mon CV
-              </a>
-            </motion.div>
+  <a href="#projets" className="btn-white">
+    Voir mes projets
+    <FiArrowRight size={15} />
+  </a>
+
+  <a
+  href="/mbena-folio/public/cv/CV_MOUHAMADOU_MBENA_MANAL_TemplateS(1).pdf"
+  download
+  className="btn-outline"
+>
+  <FiDownload size={15} />
+  Télécharger mon CV
+</a>
+</motion.div>
 
             <motion.div
               variants={item}
