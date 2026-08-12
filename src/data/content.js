@@ -79,24 +79,29 @@ export const experiences = [
     role: 'Technicien GSM',
     place: 'Ola GSM',
     period: 'Formation',
-    description: 'Maintenance téléphone, diagnostic et assistance client.',
+    description:
+      'Maintenance téléphone, diagnostic et assistance client.',
   },
+
   {
     role: 'Développeur Web Freelance',
     place: 'Projets personnels',
     period: '2026',
-    description: 'Conception et développement de projets web full stack.',
+    description:
+      'Conception et développement de projets web full stack.',
   },
+
   {
     role: 'Étudiant — EIG Bénin',
     place: 'Formation développement web',
     period: 'Formation',
-    description: 'Frontend, backend et bonnes pratiques de développement.',
+    description:
+      'Frontend, backend et bonnes pratiques de développement.',
   },
 ];
 
 export const contactInfo = {
-  email: 'contact@mbena.dev',
+  email: 'mailto:contact@mbena.dev',
   location: 'Cotonou, Bénin',
   linkedin: 'https://www.linkedin.com',
   github: 'https://github.com',
