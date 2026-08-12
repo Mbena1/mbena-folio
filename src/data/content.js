@@ -35,37 +35,42 @@ export const projects = [
     index: '01',
     name: 'VOYNEX',
     description:
-      'Plateforme de réservation de voyages pensée pour une recherche fluide, rapide et rassurante.',
-    tech: ['Laravel', 'React', 'MySQL'],
+      'Plateforme moderne de voyage permettant de découvrir des destinations et de réserver des expériences au Bénin.',
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Supabase'],
     image:
       'https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    liveUrl: 'https://eclectic-chimera-2d97fe.netlify.app/',
   },
+
   {
     index: '02',
+    name: 'SEGURO',
+    description:
+      'Expérience digitale premium pour un hôtel de luxe, avec présentation des chambres, expériences, restaurant, spa et réservation.',
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
+    image:
+      'https://images.pexels.com/photos/261101/pexels-photo-261101.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    liveUrl: 'https://beamish-chebakia-a5ab09.netlify.app/',
+  },
+
+  {
+    index: '03',
+    name: 'Tripma',
+    description:
+      'Application moderne de réservation de vols conçue autour d’une expérience de recherche et de réservation fluide.',
+    tech: ['React', 'Vite', 'Tailwind CSS'],
+    image:
+      'https://images.pexels.com/photos/1850619/pexels-photo-1850619.jpeg?auto=compress&cs=tinysrgb&w=1200',
+  },
+
+  {
+    index: '04',
     name: 'MOBINOVA',
     description:
-      "Site web pour atelier de réparation mobile. Gestion des interventions et relation client.",
+      'Site web pour atelier de réparation mobile avec gestion des interventions et relation client.',
     tech: ['PHP', 'MySQL', 'HTML', 'CSS'],
     image:
       'https://images.pexels.com/photos/47261/pexels-photo-47261.jpeg?auto=compress&cs=tinysrgb&w=1200',
-  },
-  {
-    index: '03',
-    name: 'Hotel Seguro',
-    description:
-      'Site vitrine hôtelier élégant. Présentation des chambres, services et réservation.',
-    tech: ['HTML', 'CSS', 'Bootstrap'],
-    image:
-      'https://images.pexels.com/photos/261101/pexels-photo-261101.jpeg?auto=compress&cs=tinysrgb&w=1200',
-  },
-  {
-    index: '04',
-    name: 'Tripma',
-    description:
-      'Application moderne de réservation de vols. Interface épurée et expérience fluide.',
-    tech: ['React', 'Tailwind CSS'],
-    image:
-      'https://images.pexels.com/photos/1850619/pexels-photo-1850619.jpeg?auto=compress&cs=tinysrgb&w=1200',
   },
 ];
 
