@@ -121,7 +121,7 @@ export default function Hero() {
 
               {/* TÉLÉCHARGER LE CV */}
               <a
-                href="/cv/CV_MOUHAMADOU_MBENA_MANAL_TemplateS(1).pdf"
+                href="/cv/CV_MOUHAMADOU_MBENA_MANAL_TemplateS.pdf"
                 download="CV_MOUHAMADOU_MBENA_MANAL.pdf"
                 type="application/pdf"
                 className="btn-outline cursor-pointer touch-manipulation"
