@@ -16,7 +16,7 @@ export default function Projects() {
           {projects.map((project, i) => (
             <motion.a
               key={project.name}
-              href={project.liveUrl || '#'}
+              href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
               initial={{ opacity: 0, y: 24 }}
@@ -27,22 +27,26 @@ export default function Projects() {
                 delay: i * 0.05,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="group relative grid overflow-hidden rounded-2xl border border-white/[0.08] bg-surface transition-colors duration-500 hover:border-white/20 sm:grid-cols-[1.1fr_1fr]"
+              whileTap={{ scale: 0.98 }}
+              className="group relative z-10 grid cursor-pointer touch-manipulation overflow-hidden rounded-2xl border border-white/[0.08] bg-surface transition-colors duration-500 hover:border-white/20 sm:grid-cols-[1.1fr_1fr]"
             >
-              {/* Image left */}
+              {/* Image */}
               <div className="relative aspect-[16/10] overflow-hidden sm:aspect-auto">
                 <img
                   src={project.image}
                   alt={project.name}
                   loading="lazy"
+                  draggable="false"
                   className="h-full w-full object-cover grayscale transition-transform duration-700 group-hover:scale-105"
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent to-base/60 sm:to-base/40" />
-                <div className="absolute inset-0 bg-gradient-to-t from-base/60 via-transparent to-transparent" />
+                {/* Les overlays ne doivent jamais bloquer le clic */}
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-transparent to-base/60 sm:to-base/40" />
+
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-base/60 via-transparent to-transparent" />
               </div>
 
-              {/* Info right */}
+              {/* Informations */}
               <div className="flex flex-col justify-center p-8 sm:p-10">
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-xs text-zinc-600">
@@ -70,7 +74,6 @@ export default function Projects() {
                   ))}
                 </ul>
 
-                {/* Live project link */}
                 {project.liveUrl && (
                   <span className="mt-7 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-zinc-400 transition-colors duration-300 group-hover:text-white">
                     Voir le projet

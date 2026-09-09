@@ -33,15 +33,14 @@ export const technologies = [
 export const projects = [
   {
     index: '01',
-    name: 'VOYNEX',
+    name: 'THE RT',
     description:
-      'Plateforme moderne de voyage permettant de découvrir des destinations et de réserver des expériences au Bénin.',
+      'Application d’automatisation X permettant de surveiller des comptes et d’exécuter automatiquement des actions selon des règles configurées.',
     tech: ['React', 'Vite', 'Tailwind CSS', 'Supabase'],
     image:
-      'https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    liveUrl: 'https://eclectic-chimera-2d97fe.netlify.app/',
+      'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    liveUrl: 'https://the-rt.netlify.app/monitored-accounts',
   },
-
   {
     index: '02',
     name: 'SEGURO',
@@ -52,25 +51,15 @@ export const projects = [
       'https://images.pexels.com/photos/261101/pexels-photo-261101.jpeg?auto=compress&cs=tinysrgb&w=1200',
     liveUrl: 'https://beamish-chebakia-a5ab09.netlify.app/',
   },
-
   {
     index: '03',
-    name: 'Tripma',
+    name: 'VOYNEX',
     description:
-      'Application moderne de réservation de vols conçue autour d’une expérience de recherche et de réservation fluide.',
-    tech: ['React', 'Vite', 'Tailwind CSS'],
+      'Plateforme moderne de voyage permettant de découvrir des destinations et de réserver des expériences au Bénin.',
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Supabase'],
     image:
-      'https://images.pexels.com/photos/1850619/pexels-photo-1850619.jpeg?auto=compress&cs=tinysrgb&w=1200',
-  },
-
-  {
-    index: '04',
-    name: 'MOBINOVA',
-    description:
-      'Site web pour atelier de réparation mobile avec gestion des interventions et relation client.',
-    tech: ['PHP', 'MySQL', 'HTML', 'CSS'],
-    image:
-      'https://images.pexels.com/photos/47261/pexels-photo-47261.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    liveUrl: 'https://eclectic-chimera-2d97fe.netlify.app/',
   },
 ];
 
@@ -82,7 +71,6 @@ export const experiences = [
     description:
       'Maintenance téléphone, diagnostic et assistance client.',
   },
-
   {
     role: 'Développeur Web Freelance',
     place: 'Projets personnels',
@@ -90,7 +78,6 @@ export const experiences = [
     description:
       'Conception et développement de projets web full stack.',
   },
-
   {
     role: 'Étudiant — EIG Bénin',
     place: 'Formation développement web',
@@ -101,7 +88,7 @@ export const experiences = [
 ];
 
 export const contactInfo = {
-  email: 'mailto:contact@mbena.dev',
+  email: 'contact@mbena.dev',
   location: 'Cotonou, Bénin',
   linkedin: 'https://www.linkedin.com',
   github: 'https://github.com',
