@@ -74,7 +74,7 @@ export default function Hero() {
               variants={item}
               className="eyebrow mb-6"
             >
-              Développeur Full Stack — Bénin
+              Développeur Web — Bénin
             </motion.p>
 
             <motion.h1

@@ -3,14 +3,14 @@ export const navLinks = [
   { label: 'À propos', href: '#about' },
   { label: 'Compétences', href: '#technologies' },
   { label: 'Projets', href: '#projets' },
-  { label: 'Expérience', href: '#experience' },
+  { label: 'Parcours', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ];
 
 export const stats = [
   { value: '12+', label: 'Projets réalisés' },
-  { value: '14', label: 'Technologies maîtrisées' },
-  { value: '03', label: "Années d'apprentissage" },
+  { value: '14', label: 'Technologies utilisées' },
+  { value: '1', label: 'Année de formation' },
   { value: '∞', label: 'Passion pour le développement' },
 ];
 
@@ -22,7 +22,7 @@ export const technologies = [
   'PHP',
   'MySQL',
   'Git',
-  'Github',
+  'GitHub',
   'Figma',
   'HTML5',
   'CSS3',
@@ -39,7 +39,7 @@ export const projects = [
     tech: ['React', 'Vite', 'Tailwind CSS', 'Supabase'],
     image:
       'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    liveUrl: 'https://the-rt.netlify.app/monitored-accounts',
+    liveUrl: 'https://the-rt.netlify.app/',
   },
   {
     index: '02',
@@ -65,25 +65,18 @@ export const projects = [
 
 export const experiences = [
   {
-    role: 'Technicien GSM',
-    place: 'Ola GSM',
-    period: 'Formation',
-    description:
-      'Maintenance téléphone, diagnostic et assistance client.',
-  },
-  {
-    role: 'Développeur Web Freelance',
+    role: 'Développeur Web',
     place: 'Projets personnels',
     period: '2026',
     description:
-      'Conception et développement de projets web full stack.',
+      'Conception et développement de projets web permettant de mettre en pratique mes compétences en développement frontend et backend.',
   },
   {
-    role: 'Étudiant — EIG Bénin',
-    place: 'Formation développement web',
-    period: 'Formation',
+    role: 'Formation professionnelle en développement web',
+    place: 'EIG Bénin',
+    period: 'En cours — 2026',
     description:
-      'Frontend, backend et bonnes pratiques de développement.',
+      'Formation professionnelle d’un an en développement web, avec apprentissage du frontend, du backend, des bases de données et des bonnes pratiques de développement.',
   },
 ];
 
@@ -93,3 +86,4 @@ export const contactInfo = {
   linkedin: 'https://www.linkedin.com',
   github: 'https://github.com',
 };
+
